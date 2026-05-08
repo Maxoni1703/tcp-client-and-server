@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Sokert.vcxproj" />
+  <Project Path="Sokert.vcxproj" Id="bb108a56-7f9e-4841-a993-8baf59662dab" />
 </Solution>

@@ -24,6 +24,7 @@
     <ProjectGuid>{bb108a56-7f9e-4841-a993-8baf59662dab}</ProjectGuid>
     <RootNamespace>Sokert</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Soket</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
